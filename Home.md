@@ -2,6 +2,8 @@
 
 It is needed to draw the weather temperature (min and max) and precipitations per county in the dates where visit data is existent. For this, the following steps have been done:
 
+![Design Extraction Weather to Plot](https://i.ibb.co/7YXYSsm/visitdata-covid-2.png)
+
 **1. Extraction of history weather information.** The API that it has been used is: https://www.weatherapi.com/. This API allow to indicate a day as maximum for 30 days, retrieving the weather. To obtain more that 30 days, in the back-end a ETL process has been defined. This process stores all the daily weather information for county per state in a GCloud Batch. Sample of JSON stored in file:
 
 `{
